@@ -127,3 +127,56 @@ behavior:"smooth"
 });
 
 }
+const themeBtn = document.getElementById("themeToggle");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+        themeBtn.innerHTML = "☀️";
+        localStorage.setItem("theme","dark");
+    }else{
+        themeBtn.innerHTML = "🌙";
+        localStorage.setItem("theme","light");
+    }
+});
+
+if(localStorage.getItem("theme")==="dark"){
+    document.body.classList.add("dark");
+    themeBtn.innerHTML="☀️";
+}
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function () {
+    if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+};
+
+topBtn.onclick = function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".tool-card, .section-title, .founder-section").forEach((el)=>{
+    el.classList.add("hidden");
+    observer.observe(el);
+});
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("service-worker.js")
+      .then(() => console.log("Service Worker Registered"))
+      .catch(err => console.log(err));
+  });
+}
