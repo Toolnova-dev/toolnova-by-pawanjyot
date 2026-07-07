@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Age Calculator | ToolNova</title>
+
+<link rel="stylesheet" href="age.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="icon">
+🎂
+</div>
+
+<h1>Age Calculator</h1>
+
+<p class="subtitle">
+Calculate your exact age instantly in Years, Months, Days and much more.
+</p>
+
+<input type="date" id="dob">
+
+<button id="calculateBtn" onclick="calculateAge()">
+Calculate Age
+</button>
+
+<div id="result" class="result">
+
+<h2>Your Age</h2>
+
+<div class="age-box">
+
+<div class="age-item">
+<span>--</span>
+<small>Years</small>
+</div>
+
+<div class="age-item">
+<span>--</span>
+<small>Months</small>
+</div>
+
+<div class="age-item">
+<span>--</span>
+<small>Days</small>
+</div>
+
+</div>
+
+</div>
+
+<div id="extraInfo" class="extra-info">
+
+<div class="info-card">
+<h3>🎂 Next Birthday</h3>
+<p id="birthdayLeft">--</p>
+</div>
+
+<div class="info-card">
+<h3>📅 Total Days</h3>
+<p id="totalDays">--</p>
+</div>
+
+<div class="info-card">
+<h3>⏰ Total Hours</h3>
+<p id="totalHours">--</p>
+</div>
+
+<div class="info-card">
+<h3>🕒 Total Minutes</h3>
+<p id="totalMinutes">--</p>
+</div>
+
+<div class="info-card">
+<h3>⏱ Total Seconds</h3>
+<p id="totalSeconds">--</p>
+</div>
+
+</div>
+
+<a href="index.html" class="back-btn">
+← Back to Home
+</a>
+
+</div>
+
+</div>
+
+<script src="age.js"></script>
+
+</body>
+
+</html>

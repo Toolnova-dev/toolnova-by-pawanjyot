@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ToolNova | All-in-One Online Tools</title>
+
+<meta name="description"
+content="Free Online Tools including Age Calculator, BMI Calculator, Password Generator, EMI Calculator and more.">
+
+<link rel="icon" href="images/logo.png">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div id="loader">
+    <div class="loader-content">
+        <img src="images/logo.png" class="loader-logo" alt="ToolNova">
+        <h1>ToolNova</h1>
+        <div class="loading-bar">
+            <span></span>
+        </div>
+        <p>Loading Tools...</p>
+    </div>
+</div>
+<div class="bg-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div id="progressBar"></div>
+
+<button id="topBtn" onclick="scrollToTop()">
+    ↑
+</button>
+<header class="hero">
+
+<nav class="navbar">
+
+<div class="logo reveal">
+
+<img src="images/logo.png" class="logo-img">
+
+<span>ToolNova</span>
+
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+</div>
+
+<div class="menu reveal">
+
+<a href="#">Home</a>
+
+<a href="#tools">Tools</a>
+
+<a href="#about">About</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<div class="hero-content reveal">
+
+<h1>
+<span class="gradient-text">One Platform.</span><br>
+Unlimited Free Online Tools
+</h1>
+
+<p>
+Fast ⚡ Secure 🔒 Free 💙 Mobile Friendly 📱
+</p>
+
+<div class="hero-buttons reveal">
+
+<button class="primary-btn reveal"
+onclick="location.href='#tools'">
+
+🚀 Explore Tools
+
+</button>
+
+<button class="secondary-btn reveal"
+onclick="location.href='about.html'">
+
+About ToolNova
+
+</button>
+
+</div>
+<div class="stats">
+
+    <div>
+        <h2>2+</h2>
+        <p>Free Tools</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Free Forever</p>
+    </div>
+
+    <div>
+        <h2>24/7</h2>
+        <p>Available</p>
+    </div>
+
+</div>
+<a href="#tools" class="scroll-down">
+⬇
+</a>
+</header>
+<section class="founder-intro reveal">
+
+    <div class="founder-badge">
+        👨‍💻 Proudly Created in India
+    </div>
+
+    <h2>Built by <span class="gradient-text">Pawanjyot Singh Sethi</span></h2>
+
+    <p>
+        Founder • Developer • Designer of ToolNova
+    </p>
+
+    <p class="founder-desc">
+        ToolNova was created with one mission:
+        to provide fast, free and easy-to-use online tools for everyone.
+    </p>
+
+</section>
+
+<div class="search-box reveal">
+
+<input
+type="text"
+id="search"
+placeholder="🔍 Search free online tools..."
+onkeyup="searchTools()">
+
+</div>
+
+<section class="section-title reveal">
+<div class="founder-avatar">
+    👤
+</div>
+
+<h2>⭐ Popular Tools</h2>
+
+<p>
+Most Used Free Online Tools
+</p>
+
+</section>
+
+<section class="tools reveal" id="tools">
+  <div class="tool-card reveal">
+
+<div class="badge reveal">⭐ Popular</div>
+
+<h2>🎂 Age Calculator</h2>
+
+<p>
+Calculate your exact age in Years, Months and Days instantly.
+</p>
+
+<div class="feature reveal">
+⚡ Instant Result
+</div>
+
+<button onclick="location.href='age.html'">
+Open Tool →
+</button>
+
+</div>
+
+<div class="tool-card reveal">
+
+<div class="badge reveal">⭐ Popular</div>
+
+<h2>⚖️ BMI Calculator</h2>
+
+<p>
+Check your Body Mass Index and know your health status.
+</p>
+
+<div class="feature reveal">
+💪 Health Check
+</div>
+
+<button onclick="location.href='bmi.html'">
+Open Tool →
+</button>
+
+</div>
+
+<div class="tool-card reveal">
+
+<div class="badge coming reveal">
+Coming Soon
+</div>
+
+<h2>🔐 Password Generator</h2>
+
+<p>
+Generate strong and secure passwords in one click.
+</p>
+
+<div class="feature reveal">
+🚀 Coming Soon
+</div>
+
+<button disabled>
+Coming Soon
+</button>
+
+</div>
+
+<div class="tool-card reveal">
+
+<div class="badge coming reveal">
+Coming Soon
+</div>
+
+<h2>💰 EMI Calculator</h2>
+
+<p>
+Calculate your monthly loan EMI instantly.
+</p>
+
+<div class="feature">
+📈 Finance Tool
+</div>
+
+<button disabled>
+Coming Soon
+</button>
+
+</div>
+</section>
+
+<section id="about" class="about reveal">
+
+    <h2>Why Choose ToolNova?</h2>
+
+    <p>
+        ToolNova is your all-in-one platform for fast, free and secure online tools.
+        Our goal is to provide simple, accurate and mobile-friendly tools that anyone
+        can use without signing up.
+    </p>
+
+</section>
+
+<section class="founder-section reveal" id="about">
+
+    <div class="founder-left">
+
+<div class="founder-photo">
+    <img src="images/founder.jpg" alt="Pawanjyot Singh Sethi">
+</div>
+
+    </div>
+
+    <div class="founder-right">
+
+        <h2>Meet the Founder</h2>
+
+        <h3>Pawanjyot Singh Sethi</h3>
+<div class="verified-founder">
+    ✔ Verified Founder
+</div>
+        <p class="role">
+            Founder • Developer • Designer
+        </p>
+
+        <p>
+            Hi, I'm Pawanjyot Singh Sethi, the creator of ToolNova.
+
+            I started ToolNova with one simple mission:
+            to provide free, fast and useful online tools for everyone.
+
+            Every feature is carefully designed to be clean,
+            mobile-friendly and easy to use.
+        </p>
+<div class="founder-stats">
+
+    <div>
+        <h3>2026</h3>
+        <span>Founded</span>
+    </div>
+
+    <div>
+        <h3>2+</h3>
+        <span>Tools</span>
+    </div>
+
+    <div>
+        <h3>100%</h3>
+        <span>Free</span>
+    </div>
+
+</div>
+        <blockquote>
+            "Small ideas become big platforms when you never stop building."
+        </blockquote>
+
+    </div>
+
+</section>
+
+<section class="journey reveal">
+
+    <h2>🚀 My Journey</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="circle">2026</div>
+            <div class="content">
+                <h3>ToolNova Started</h3>
+                <p>The idea of creating one platform for free online tools was born.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">01</div>
+            <div class="content">
+                <h3>First Tools Released</h3>
+                <p>Age Calculator and BMI Calculator became the first live tools.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">🎯</div>
+            <div class="content">
+                <h3>Future Goal</h3>
+                <p>Launch 50+ useful online tools for everyone around the world.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<div class="founder-social">
+
+    <a href="#">📧 Email</a>
+
+    <a href="#">📷 Instagram</a>
+
+    <a href="#">💻 GitHub</a>
+
+</div>
+<section class="trust-section">
+
+    <h2>💎 Why Trust ToolNova?</h2>
+
+    <div class="trust-grid">
+
+        <div class="trust-card">
+            <h3>⚡ Fast</h3>
+            <p>Lightning-fast tools that work instantly.</p>
+        </div>
+
+        <div class="trust-card">
+            <h3>🔒 Secure</h3>
+            <p>Your data stays on your device whenever possible.</p>
+        </div>
+
+        <div class="trust-card">
+            <h3>📱 Mobile Friendly</h3>
+            <p>Optimized for Android, iPhone and desktop.</p>
+        </div>
+
+        <div class="trust-card">
+            <h3>🆓 Always Free</h3>
+            <p>No signup. No hidden charges. Free forever.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="testimonials">
+
+    <h2>⭐ What Users Say</h2>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <p>"Very clean and fast website. Age Calculator works perfectly!"</p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <span>— Rahul</span>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"Simple design and super easy to use on mobile."</p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <span>— Priya</span>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"Looking forward to more tools. Great project!"</p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <span>— Aman</span>
+        </div>
+
+    </div>
+
+</section>
+<section class="faq-section">
+
+    <h2>❓ Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Is ToolNova completely free?
+        </button>
+        <div class="faq-answer">
+            <p>Yes. All current tools on ToolNova are completely free to use.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Do I need to create an account?
+        </button>
+        <div class="faq-answer">
+            <p>No. You can use all tools without signing up.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Is my data safe?
+        </button>
+        <div class="faq-answer">
+            <p>Yes. We respect your privacy and do not store personal information unnecessarily.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Will more tools be added?
+        </button>
+        <div class="faq-answer">
+            <p>Yes. We are continuously adding new free online tools.</p>
+        </div>
+    </div>
+
+</section>
+<section class="contact-founder">
+
+    <h2>Let's Build Something Amazing 🚀</h2>
+
+    <p>
+        Have a suggestion, found a bug, or want to request a new tool?
+        I'd love to hear from you.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a href="mailto:your@email.com" class="contact-btn">
+            📧 Email Me
+        </a>
+
+        <a href="contact.html" class="contact-btn">
+            💬 Contact Page
+        </a>
+
+    </div>
+
+</section>
+<section class="updates">
+
+    <h2>🚀 What's New</h2>
+
+    <div class="update-card">
+        <span class="update-tag">NEW</span>
+
+        <h3>Age Calculator Improved</h3>
+
+        <p>
+            Added live age calculation, next birthday countdown,
+            total days, hours, minutes and seconds lived.
+        </p>
+
+        <small>Updated: July 2026</small>
+    </div>
+
+    <div class="update-card">
+        <span class="update-tag">COMING SOON</span>
+
+        <h3>GST Calculator</h3>
+
+        <p>
+            Fast GST calculation for businesses and individuals.
+        </p>
+
+        <small>Coming Soon</small>
+    </div>
+
+</section>
+<footer id="contact">
+
+    <div class="footer-logo reveal">
+
+        <img src="images/logo.png" class="logo-img" alt="ToolNova Logo">
+
+        <h2>ToolNova</h2>
+
+    </div>
+
+    <p>
+        Your All-in-One Free Online Tools Platform.
+    </p>
+
+    <div class="footer-links reveal">
+
+        <a href="about.html">About</a>
+
+        <a href="privacy.html">Privacy</a>
+
+        <a href="terms.html">Terms</a>
+
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ToolNova • Made with ❤️ in India
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
