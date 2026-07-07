@@ -180,3 +180,99 @@ if ("serviceWorker" in navigator) {
       .catch(err => console.log(err));
   });
 }
+let deferredPrompt;
+const installBtn = document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBtn.style.display = "inline-block";
+});
+
+installBtn.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+
+    deferredPrompt.prompt();
+
+    const { outcome } = await deferredPrompt.userChoice;
+
+    if (outcome === "accepted") {
+        console.log("App Installed");
+    }
+
+    deferredPrompt = null;
+    installBtn.style.display = "none";
+});
+/* LOADER */
+
+window.addEventListener("load",()=>{
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.display="none";
+
+showToast("🎉 Welcome to ToolNova");
+
+},1200);
+
+});
+
+/* TOAST */
+
+function showToast(message){
+
+const toast=document.getElementById("toast");
+
+toast.innerHTML=message;
+
+toast.className="show";
+
+setTimeout(()=>{
+
+toast.className=toast.className.replace("show","");
+
+},3500);
+
+}
+
+/* INSTALL */
+
+let deferredPrompt;
+
+const popup=document.getElementById("installPopup");
+
+const installBtn=document.getElementById("installNow");
+
+const closeBtn=document.getElementById("closePopup");
+
+window.addEventListener("beforeinstallprompt",(e)=>{
+
+e.preventDefault();
+
+deferredPrompt=e;
+
+popup.style.display="flex";
+
+});
+
+installBtn.addEventListener("click",async()=>{
+
+popup.style.display="none";
+
+if(deferredPrompt){
+
+deferredPrompt.prompt();
+
+await deferredPrompt.userChoice;
+
+deferredPrompt=null;
+
+}
+
+});
+
+closeBtn.addEventListener("click",()=>{
+
+popup.style.display="none";
+
+});

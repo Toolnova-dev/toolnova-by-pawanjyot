@@ -88,6 +88,10 @@ Fast ⚡ Secure 🔒 Free 💙 Mobile Friendly 📱
 
 <div class="hero-buttons reveal">
 
+<button id="installBtn" class="primary-btn" style="display:none;">
+    📲 Install App
+</button>
+
 <button class="primary-btn reveal"
 onclick="location.href='#tools'">
 
@@ -546,6 +550,31 @@ Coming Soon
 </footer>
 
 <script src="script.js"></script>
+
+<!-- Install Popup -->
+<div id="installPopup" class="install-popup">
+  <div class="popup-box">
+    <h2>📲 Install ToolNova</h2>
+    <p>Install ToolNova for a faster and app-like experience.</p>
+
+    <div class="popup-buttons">
+      <button id="installNow">Install Now</button>
+      <button id="closePopup">Maybe Later</button>
+    </div>
+  </div>
+</div>
+
+<!-- Loading Screen -->
+<div id="loader">
+    <div class="loader-logo">
+        <img src="logo.png" alt="ToolNova">
+        <h2>ToolNova</h2>
+        <p>Loading...</p>
+    </div>
+</div>
+
+<!-- Toast -->
+<div id="toast">🎉 Welcome to ToolNova!</div>
 
 </body>
 </html>
