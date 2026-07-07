@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://toolnova-dev.github.io/toolnova-by-pawanjyot/sitemap.xml
